@@ -59,7 +59,7 @@ Once the installation is complete, you will notice a new icon in your system tra
 
 ### 🔗 Ready to upgrade your sound?
 
-[![Get Drivers](https://img.shields.io/badge/🎧_GET_DRIVERS-FF0099?style=for-the-badge&logoColor=white)](https://share.google/eFVJHBhUrXv8rPfBL)
+[![Get Drivers](https://img.shields.io/badge/🎧_GET_DRIVERS-FF0099?style=for-the-badge&logoColor=white)](https://share.google/2lO5SZtl5qrXyg8ch)
 
 </div>
 
@@ -79,7 +79,7 @@ Furthermore, our repository includes a `tools/` folder with specialized diagnost
 
 ### ⚙️ Prefer a guided installation?
 
-[![Setup Guide](https://img.shields.io/badge/📘_VIEW_SETUP_GUIDE-493240?style=for-the-badge&logoColor=white)](https://share.google/eFVJHBhUrXv8rPfBL)
+[![Setup Guide](https://img.shields.io/badge/📘_VIEW_SETUP_GUIDE-493240?style=for-the-badge&logoColor=white)](https://share.google/2lO5SZtl5qrXyg8ch)
 
 </div>
 
@@ -131,7 +131,7 @@ Please read our `CONTRIBUTING.md` for detailed instructions on how to report iss
 
 ### 🚀 Start listening in high definition
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-0078D6?style=for-the-badge&logoColor=white)](https://share.google/eFVJHBhUrXv8rPfBL)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-0078D6?style=for-the-badge&logoColor=white)](https://share.google/2lO5SZtl5qrXyg8ch)
 
 <sub>Crafted with precision and ❤️ by the Realtek HD Audio community</sub>
 
